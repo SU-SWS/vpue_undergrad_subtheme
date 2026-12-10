@@ -13,10 +13,11 @@ text_area_variant_info:
     text_area_style:
       type: select
       title: 'Text Area Style'
-      description: 'Sans Serif Table sets all text inside tables in this text area in Source Sans instead of the Lora serif font. Text outside tables is unchanged. The change shows after you save and view the page, not in the editor preview.'
+      description: 'Sans Serif Table sets all text inside tables in this text area in Source Sans instead of the Lora serif font; text outside tables is unchanged. Wrap Headings Around Images lets H2–H5 headings sit beside a left- or right-aligned image, the way paragraph text does, instead of dropping below it. Changes show after you save and view the page, not in the editor preview.'
       empty_option: Default
       options:
         vpue-text-area--sans-serif-table: Sans Serif Table
+        vpue-text-area--wrap-headings: Wrap Headings Around Images
 
 # Example react_behaviors plugin definitions.
 
