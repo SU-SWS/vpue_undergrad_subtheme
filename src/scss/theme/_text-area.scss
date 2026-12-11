@@ -1,0 +1,15 @@
+@charset "UTF-8";
+
+// Text Area (stanford_wysiwyg) variants.
+// Class is added in vpue_undergrad_subtheme.theme from the
+// `text_area_variant_info` behavior in vpue_undergrad_subtheme.react_behaviors.yml.
+
+// Sans Serif Table: every bit of text inside a table uses Source Sans instead
+// of Lora. `table *` (0,1,1) outranks the Lora rules in base/_base-fonts.scss
+// (h1–h5, .su-link--internal, p.su-callout-text), and theme/ loads last.
+.vpue-text-area--sans-serif-table {
+  table,
+  table * {
+    @include sans;
+  }
+}

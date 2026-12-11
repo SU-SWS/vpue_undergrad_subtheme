@@ -1,5 +1,24 @@
-# Example react_behaviors plugin definitions.
 # Plugin property $defaults are defined in ReactBehaviorsPluginManager.
+# @see https://github.com/SU-SWS/react_paragraphs/blob/8.x/modules/react_paragraphs_behaviors/react_paragraphs_behaviors.react_behaviors.yml
+# @Note: `*.config.*.description` is REQUIRED and must not be empty.
+# Option keys are the CSS classes emitted on the paragraph and are persisted in
+# paragraph behavior settings — relabel freely, but never rename a key.
+
+text_area_variant_info:
+  id: text_area_style
+  label: 'Text Area Style'
+  bundles:
+    - paragraphs_type|stanford_wysiwyg
+  config:
+    text_area_style:
+      type: select
+      title: 'Text Area Style'
+      description: 'Sans Serif Table sets all text inside tables in this text area in Source Sans instead of the Lora serif font. Text outside tables is unchanged. The change shows after you save and view the page, not in the editor preview.'
+      empty_option: Default
+      options:
+        vpue-text-area--sans-serif-table: Sans Serif Table
+
+# Example react_behaviors plugin definitions.
 
 #card_style:
 #  id: card_style
