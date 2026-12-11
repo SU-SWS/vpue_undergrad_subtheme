@@ -13,3 +13,16 @@
     @include sans;
   }
 }
+
+// Wrap Headings Around Images: Decanter's `types` mixin (re-applied to h1–h6
+// in base/_base-fonts.scss) sets `clear: both`, which pushes every heading
+// below a floated image. Undo that for h2–h5 so they flow beside the image
+// like paragraph text. (0,1,1) beats the base `h2` / `[class^=su-type]` rules.
+.vpue-text-area--wrap-headings {
+  h2,
+  h3,
+  h4,
+  h5 {
+    clear: none;
+  }
+}
